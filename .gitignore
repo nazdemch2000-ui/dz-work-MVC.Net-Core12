@@ -1,0 +1,63 @@
+# ---------- .NET / ASP.NET Core ----------
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.cache
+*.rsuser
+*.pdb
+*.opendb
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+
+# EF Core / local DB
+*.mdf
+*.ldf
+*.ndf
+
+# ---------- Node / React / Vite ----------
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+*.local
+
+# ---------- Logs ----------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Environment / secrets ----------
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+
+# ---------- Editor / OS ----------
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

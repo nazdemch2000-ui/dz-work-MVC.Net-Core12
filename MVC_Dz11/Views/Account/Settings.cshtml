@@ -1,0 +1,19 @@
+@model MVC_Dz11.Models.User
+@{
+    ViewData["Title"] = "Налаштування";
+}
+
+<h1 class="h3 mb-3">Налаштування профілю</h1>
+
+<dl class="row">
+    <dt class="col-sm-3">Ім'я</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+
+    <dt class="col-sm-3">Email</dt>
+    <dd class="col-sm-9">@Model.Email</dd>
+
+    <dt class="col-sm-3">Телефон</dt>
+    <dd class="col-sm-9">@Model.PhoneNumber</dd>
+</dl>
+
+<a asp-action="ChangePassword" asp-route-id="@Model.Id" class="btn btn-primary">Змінити пароль</a>
